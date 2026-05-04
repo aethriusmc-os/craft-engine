@@ -1,9 +1,7 @@
-rootProject.name = "craft-engine"
+rootProject.name = "block-engine"
 include(":core")
 include(":bukkit")
 include(":bukkit:legacy")
-include(":bukkit:compatibility")
-include(":bukkit:compatibility:legacy")
 include(":bukkit:loader")
 include(":bukkit:paper-loader")
 include(":common-files")
