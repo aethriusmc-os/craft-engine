@@ -18,8 +18,8 @@ dependencies {
     implementation(project(":core"))
     implementation(project(":bukkit"))
     implementation(project(":bukkit:legacy"))
-    implementation(project(":bukkit:compatibility"))
-    implementation(project(":bukkit:compatibility:legacy"))
+
+
     implementation(project(":common-files"))
 
     // concurrentutil
@@ -50,9 +50,9 @@ bukkit {
     load = net.minecrell.pluginyml.bukkit.BukkitPluginDescription.PluginLoadOrder.STARTUP
     main = "net.momirealms.craftengine.bukkit.plugin.BukkitCraftEnginePlugin"
     version = rootProject.properties["project_version"] as String
-    name = "CraftEngine"
+    name = "BlockEngine"
     apiVersion = "1.20"
-    authors = listOf("XiaoMoMi")
+    authors = listOf("Aethrius", "XiaoMoMi")
     contributors = listOf("https://github.com/Xiao-MoMi/craft-engine/graphs/contributors")
     softDepend = listOf("WorldEdit", "FastAsyncWorldEdit")
     foliaSupported = true

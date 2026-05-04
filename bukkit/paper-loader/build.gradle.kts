@@ -22,8 +22,8 @@ dependencies {
     implementation(project(":core"))
     implementation(project(":bukkit"))
     implementation(project(":bukkit:legacy"))
-    implementation(project(":bukkit:compatibility"))
-    implementation(project(":bukkit:compatibility:legacy"))
+
+
     implementation(project(":common-files"))
 
     // concurrentutil
@@ -55,9 +55,9 @@ paper {
     main = "net.momirealms.craftengine.bukkit.plugin.PaperCraftEnginePlugin"
     bootstrapper = "net.momirealms.craftengine.bukkit.plugin.PaperCraftEngineBootstrap"
     version = rootProject.properties["project_version"] as String
-    name = "CraftEngine"
+    name = "BlockEngine"
     apiVersion = "1.20"
-    authors = listOf("XiaoMoMi")
+    authors = listOf("Aethrius", "XiaoMoMi")
     contributors = listOf("https://github.com/Xiao-MoMi/craft-engine/graphs/contributors")
     foliaSupported = true
     serverDependencies {
